@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages project site: served at https://<user>.github.io/<repo>/
+    // Set BASE=/Habit-tracker/ when deploying; omit for local dev.
+    base: process.env.BASE || '/',
     plugins: [
       react(),
       tailwindcss(),
