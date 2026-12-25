@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "A minimalist dark-first habit tracking dashboard with interactive analytics, streak tracking, calendar history, and offline-first persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
